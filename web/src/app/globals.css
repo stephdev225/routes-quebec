@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-papier: #f4f1ea;
+  --color-carte: #fbfaf6;
+  --color-encre: #17191d;
+  --color-gris: #6b6960;
+  --color-trait: #dcd6c8;
+  --color-petrole: #1f4e5f;
+  --color-petrole-clair: #c9d8dc;
+  --color-signal: #c2410c;
+  --color-signal-clair: #f3d4c4;
+
+  --font-titre: "Fraunces Variable", Georgia, serif;
+  --font-texte: "Inter Variable", system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-papier);
+  color: var(--color-encre);
+  font-family: var(--font-texte);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-feature-settings: "lnum" 1;
+}
+
+::selection {
+  background: var(--color-signal-clair);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-signal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .barre {
+    transition: width 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .colonne {
+    transition: height 450ms cubic-bezier(0.2, 0.8, 0.2, 1), y 450ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}

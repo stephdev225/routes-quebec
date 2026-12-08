@@ -1,0 +1,897 @@
+{
+ "journal": [
+  {
+   "correction": "En-têtes : tabulations parasites retirées des noms de colonnes",
+   "lignes": 15
+  },
+  {
+   "correction": "Heure : valeurs vides converties en « Non précisé »",
+   "lignes": 7515
+  },
+  {
+   "correction": "Jour : valeurs vides converties en « Non précisé »",
+   "lignes": 1
+  },
+  {
+   "correction": "Victimes : code 9 (3 victimes ou plus) compté comme 3, minimum garanti",
+   "lignes": 6354
+  },
+  {
+   "correction": "Région : nom ignoré, code (01 à 17) utilisé pour corriger l'encodage des tirets",
+   "lignes": 30371
+  },
+  {
+   "correction": "Région : valeurs vides converties en « Non précisé »",
+   "lignes": 23
+  },
+  {
+   "correction": "Vitesse : espaces en tête retirés (ex. « 90 » précédé d'une espace)",
+   "lignes": 362293
+  },
+  {
+   "correction": "Vitesse : valeurs vides converties en « Non précisé »",
+   "lignes": 94457
+  },
+  {
+   "correction": "Genre d'accident : valeurs vides converties en « Non précisé »",
+   "lignes": 6444
+  },
+  {
+   "correction": "Surface : valeurs vides converties en « Non précisé »",
+   "lignes": 8659
+  },
+  {
+   "correction": "Éclairage : valeurs vides converties en « Non précisé »",
+   "lignes": 9477
+  },
+  {
+   "correction": "Environnement : valeurs vides converties en « Non précisé »",
+   "lignes": 7455
+  },
+  {
+   "correction": "Météo : valeurs vides converties en « Non précisé »",
+   "lignes": 9564
+  },
+  {
+   "correction": "Localisation : valeurs vides converties en « Non précisé »",
+   "lignes": 33784
+  }
+ ],
+ "profils": [
+  {
+   "annee": 2018,
+   "lignes": 145108,
+   "version_tabalyst": "0.8.4",
+   "entetes_avec_tabulation": [
+    "\t\t\t\"REG_ADM\"",
+    "\t\t\t\"CD_LOCLN_ACCDN\"",
+    "\t\t\t\"IND_VELO\""
+   ],
+   "doublons": 0,
+   "cellules_vides": 211912,
+   "cellules": 3627700,
+   "constats": [
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "MS_ACCDN",
+     "entete_brut": "MS_ACCDN",
+     "compte": 39134,
+     "sur": 145108
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 10570,
+     "sur": 114398
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "AN",
+     "entete_brut": "AN",
+     "compte": 145108,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "HR_ACCDN",
+     "entete_brut": "HR_ACCDN",
+     "compte": 3211,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "REG_ADM",
+     "entete_brut": "\t\t\t\"REG_ADM\"",
+     "compte": 1,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 30710,
+     "sur": 145108
+    },
+    {
+     "regle": "trimmed_cells",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 87910,
+     "sur": 114398
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_GENRE_ACCDN",
+     "entete_brut": "CD_GENRE_ACCDN",
+     "compte": 1955,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ETAT_SURFC",
+     "entete_brut": "CD_ETAT_SURFC",
+     "compte": 2954,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ECLRM",
+     "entete_brut": "CD_ECLRM",
+     "compte": 3015,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ENVRN_ACCDN",
+     "entete_brut": "CD_ENVRN_ACCDN",
+     "compte": 2142,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CATEG_ROUTE",
+     "entete_brut": "CD_CATEG_ROUTE",
+     "compte": 1554,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ASPCT_ROUTE",
+     "entete_brut": "CD_ASPCT_ROUTE",
+     "compte": 2781,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_LOCLN_ACCDN",
+     "entete_brut": "\t\t\t\"CD_LOCLN_ACCDN\"",
+     "compte": 8529,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CONFG_ROUTE",
+     "entete_brut": "CD_CONFG_ROUTE",
+     "compte": 9682,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 142142,
+     "sur": 145108
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 2966,
+     "sur": 145108
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_COND_METEO",
+     "entete_brut": "CD_COND_METEO",
+     "compte": 3236,
+     "sur": 145108
+    }
+   ]
+  },
+  {
+   "annee": 2019,
+   "lignes": 134809,
+   "version_tabalyst": "0.8.4",
+   "entetes_avec_tabulation": [
+    "\t\t\t\"REG_ADM\"",
+    "\t\t\t\"CD_LOCLN_ACCDN\"",
+    "\t\t\t\"IND_VELO\""
+   ],
+   "doublons": 0,
+   "cellules_vides": 187732,
+   "cellules": 3370225,
+   "constats": [
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "MS_ACCDN",
+     "entete_brut": "MS_ACCDN",
+     "compte": 36176,
+     "sur": 134809
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 10977,
+     "sur": 109174
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "AN",
+     "entete_brut": "AN",
+     "compte": 134809,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "HR_ACCDN",
+     "entete_brut": "HR_ACCDN",
+     "compte": 2306,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "REG_ADM",
+     "entete_brut": "\t\t\t\"REG_ADM\"",
+     "compte": 1,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 25635,
+     "sur": 134809
+    },
+    {
+     "regle": "trimmed_cells",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 82264,
+     "sur": 109174
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_GENRE_ACCDN",
+     "entete_brut": "CD_GENRE_ACCDN",
+     "compte": 1780,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ETAT_SURFC",
+     "entete_brut": "CD_ETAT_SURFC",
+     "compte": 2165,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ECLRM",
+     "entete_brut": "CD_ECLRM",
+     "compte": 2203,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ENVRN_ACCDN",
+     "entete_brut": "CD_ENVRN_ACCDN",
+     "compte": 1721,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CATEG_ROUTE",
+     "entete_brut": "CD_CATEG_ROUTE",
+     "compte": 1175,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ASPCT_ROUTE",
+     "entete_brut": "CD_ASPCT_ROUTE",
+     "compte": 2072,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_LOCLN_ACCDN",
+     "entete_brut": "\t\t\t\"CD_LOCLN_ACCDN\"",
+     "compte": 7482,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CONFG_ROUTE",
+     "entete_brut": "CD_CONFG_ROUTE",
+     "compte": 7318,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 131604,
+     "sur": 134809
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 3205,
+     "sur": 134809
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_COND_METEO",
+     "entete_brut": "CD_COND_METEO",
+     "compte": 2270,
+     "sur": 134809
+    }
+   ]
+  },
+  {
+   "annee": 2020,
+   "lignes": 95183,
+   "version_tabalyst": "0.8.4",
+   "entetes_avec_tabulation": [
+    "\t\t\t\"REG_ADM\"",
+    "\t\t\t\"CD_LOCLN_ACCDN\"",
+    "\t\t\t\"IND_VELO\""
+   ],
+   "doublons": 0,
+   "cellules_vides": 128045,
+   "cellules": 2379575,
+   "constats": [
+    {
+     "regle": "minority_pattern",
+     "statut": "candidate_anomaly",
+     "colonne": "NO_SEQ_COLL",
+     "entete_brut": "NO_SEQ_COLL",
+     "compte": 106,
+     "sur": 10000
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "MS_ACCDN",
+     "entete_brut": "MS_ACCDN",
+     "compte": 24971,
+     "sur": 95183
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 8571,
+     "sur": 79225
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "AN",
+     "entete_brut": "AN",
+     "compte": 95183,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "HR_ACCDN",
+     "entete_brut": "HR_ACCDN",
+     "compte": 1051,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "REG_ADM",
+     "entete_brut": "\t\t\t\"REG_ADM\"",
+     "compte": 8,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 15958,
+     "sur": 95183
+    },
+    {
+     "regle": "trimmed_cells",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 59102,
+     "sur": 79225
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_GENRE_ACCDN",
+     "entete_brut": "CD_GENRE_ACCDN",
+     "compte": 1119,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ETAT_SURFC",
+     "entete_brut": "CD_ETAT_SURFC",
+     "compte": 1182,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ECLRM",
+     "entete_brut": "CD_ECLRM",
+     "compte": 1319,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ENVRN_ACCDN",
+     "entete_brut": "CD_ENVRN_ACCDN",
+     "compte": 1056,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CATEG_ROUTE",
+     "entete_brut": "CD_CATEG_ROUTE",
+     "compte": 853,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ASPCT_ROUTE",
+     "entete_brut": "CD_ASPCT_ROUTE",
+     "compte": 1245,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_LOCLN_ACCDN",
+     "entete_brut": "\t\t\t\"CD_LOCLN_ACCDN\"",
+     "compte": 5525,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CONFG_ROUTE",
+     "entete_brut": "CD_CONFG_ROUTE",
+     "compte": 4552,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 92836,
+     "sur": 95183
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 2347,
+     "sur": 95183
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_COND_METEO",
+     "entete_brut": "CD_COND_METEO",
+     "compte": 1341,
+     "sur": 95183
+    }
+   ]
+  },
+  {
+   "annee": 2021,
+   "lignes": 100603,
+   "version_tabalyst": "0.8.4",
+   "entetes_avec_tabulation": [
+    "\t\t\t\"REG_ADM\"",
+    "\t\t\t\"CD_LOCLN_ACCDN\"",
+    "\t\t\t\"IND_VELO\""
+   ],
+   "doublons": 0,
+   "cellules_vides": 128600,
+   "cellules": 2515075,
+   "constats": [
+    {
+     "regle": "minority_pattern",
+     "statut": "candidate_anomaly",
+     "colonne": "NO_SEQ_COLL",
+     "entete_brut": "NO_SEQ_COLL",
+     "compte": 163,
+     "sur": 10000
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "MS_ACCDN",
+     "entete_brut": "MS_ACCDN",
+     "compte": 30323,
+     "sur": 100603
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 12657,
+     "sur": 89408
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "AN",
+     "entete_brut": "AN",
+     "compte": 100603,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "HR_ACCDN",
+     "entete_brut": "HR_ACCDN",
+     "compte": 519,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "JR_SEMN_ACCDN",
+     "entete_brut": "JR_SEMN_ACCDN",
+     "compte": 1,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "REG_ADM",
+     "entete_brut": "\t\t\t\"REG_ADM\"",
+     "compte": 5,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 11195,
+     "sur": 100603
+    },
+    {
+     "regle": "trimmed_cells",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 64267,
+     "sur": 89408
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_GENRE_ACCDN",
+     "entete_brut": "CD_GENRE_ACCDN",
+     "compte": 759,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ETAT_SURFC",
+     "entete_brut": "CD_ETAT_SURFC",
+     "compte": 1151,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ECLRM",
+     "entete_brut": "CD_ECLRM",
+     "compte": 1403,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ENVRN_ACCDN",
+     "entete_brut": "CD_ENVRN_ACCDN",
+     "compte": 1227,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CATEG_ROUTE",
+     "entete_brut": "CD_CATEG_ROUTE",
+     "compte": 1387,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ASPCT_ROUTE",
+     "entete_brut": "CD_ASPCT_ROUTE",
+     "compte": 1435,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_LOCLN_ACCDN",
+     "entete_brut": "\t\t\t\"CD_LOCLN_ACCDN\"",
+     "compte": 5977,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CONFG_ROUTE",
+     "entete_brut": "CD_CONFG_ROUTE",
+     "compte": 4638,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 97564,
+     "sur": 100603
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 3039,
+     "sur": 100603
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_COND_METEO",
+     "entete_brut": "CD_COND_METEO",
+     "compte": 1339,
+     "sur": 100603
+    }
+   ]
+  },
+  {
+   "annee": 2022,
+   "lignes": 108186,
+   "version_tabalyst": "0.8.4",
+   "entetes_avec_tabulation": [
+    "\t\t\t\"REG_ADM\"",
+    "\t\t\t\"CD_LOCLN_ACCDN\"",
+    "\t\t\t\"IND_VELO\""
+   ],
+   "doublons": 0,
+   "cellules_vides": 137118,
+   "cellules": 2704650,
+   "constats": [
+    {
+     "regle": "minority_pattern",
+     "statut": "candidate_anomaly",
+     "colonne": "NO_SEQ_COLL",
+     "entete_brut": "NO_SEQ_COLL",
+     "compte": 112,
+     "sur": 10000
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "MS_ACCDN",
+     "entete_brut": "MS_ACCDN",
+     "compte": 29584,
+     "sur": 108186
+    },
+    {
+     "regle": "mixed_types",
+     "statut": "candidate_anomaly",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 14301,
+     "sur": 97227
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "AN",
+     "entete_brut": "AN",
+     "compte": 108186,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "HR_ACCDN",
+     "entete_brut": "HR_ACCDN",
+     "compte": 428,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "NB_VEH_IMPLIQUES_ACCDN",
+     "entete_brut": "NB_VEH_IMPLIQUES_ACCDN",
+     "compte": 2,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "REG_ADM",
+     "entete_brut": "\t\t\t\"REG_ADM\"",
+     "compte": 8,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 10959,
+     "sur": 108186
+    },
+    {
+     "regle": "trimmed_cells",
+     "statut": "informational",
+     "colonne": "VITESSE_AUTOR",
+     "entete_brut": "VITESSE_AUTOR",
+     "compte": 68750,
+     "sur": 97227
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_GENRE_ACCDN",
+     "entete_brut": "CD_GENRE_ACCDN",
+     "compte": 831,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ETAT_SURFC",
+     "entete_brut": "CD_ETAT_SURFC",
+     "compte": 1207,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ECLRM",
+     "entete_brut": "CD_ECLRM",
+     "compte": 1537,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ENVRN_ACCDN",
+     "entete_brut": "CD_ENVRN_ACCDN",
+     "compte": 1309,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CATEG_ROUTE",
+     "entete_brut": "CD_CATEG_ROUTE",
+     "compte": 1767,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ASPCT_ROUTE",
+     "entete_brut": "CD_ASPCT_ROUTE",
+     "compte": 1467,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_LOCLN_ACCDN",
+     "entete_brut": "\t\t\t\"CD_LOCLN_ACCDN\"",
+     "compte": 6271,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_CONFG_ROUTE",
+     "entete_brut": "CD_CONFG_ROUTE",
+     "compte": 4555,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 105399,
+     "sur": 108186
+    },
+    {
+     "regle": "constant_column",
+     "statut": "informational",
+     "colonne": "CD_ZON_TRAVX_ROUTR",
+     "entete_brut": "CD_ZON_TRAVX_ROUTR",
+     "compte": 2787,
+     "sur": 108186
+    },
+    {
+     "regle": "missing_values",
+     "statut": "informational",
+     "colonne": "CD_COND_METEO",
+     "entete_brut": "CD_COND_METEO",
+     "compte": 1378,
+     "sur": 108186
+    }
+   ]
+  }
+ ]
+}

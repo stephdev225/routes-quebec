@@ -1,0 +1,13 @@
+# Données brutes : ~110 Mo, retéléchargeables avec pipeline/telecharger.sh
+data/raw/*.csv
+data/profils/
+__pycache__/
+.pytest_cache/
+.venv/
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+*.tsbuildinfo
+.vercel
+.DS_Store
